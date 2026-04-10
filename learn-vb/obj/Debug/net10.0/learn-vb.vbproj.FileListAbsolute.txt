@@ -1,0 +1,15 @@
+/workspaces/learn-101/learn-vb/obj/Debug/net10.0/learn-vb.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/learn-101/learn-vb/obj/Debug/net10.0/learn-vb.AssemblyInfoInputs.cache
+/workspaces/learn-101/learn-vb/obj/Debug/net10.0/learn-vb.AssemblyInfo.vb
+/workspaces/learn-101/learn-vb/obj/Debug/net10.0/learn-vb.vbproj.CoreCompileInputs.cache
+/workspaces/learn-101/learn-vb/obj/Debug/net10.0/learn-vb.sourcelink.json
+/workspaces/learn-101/learn-vb/bin/Debug/net10.0/learn-vb
+/workspaces/learn-101/learn-vb/bin/Debug/net10.0/learn-vb.deps.json
+/workspaces/learn-101/learn-vb/bin/Debug/net10.0/learn-vb.runtimeconfig.json
+/workspaces/learn-101/learn-vb/bin/Debug/net10.0/learn-vb.dll
+/workspaces/learn-101/learn-vb/bin/Debug/net10.0/learn-vb.pdb
+/workspaces/learn-101/learn-vb/obj/Debug/net10.0/learn-vb.dll
+/workspaces/learn-101/learn-vb/obj/Debug/net10.0/refint/learn-vb.dll
+/workspaces/learn-101/learn-vb/obj/Debug/net10.0/learn-vb.pdb
+/workspaces/learn-101/learn-vb/obj/Debug/net10.0/learn-vb.genruntimeconfig.cache
+/workspaces/learn-101/learn-vb/obj/Debug/net10.0/ref/learn-vb.dll
